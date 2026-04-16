@@ -19,7 +19,7 @@ This application helps users record, organize, and analyze their expenses throug
 * Top spending category display
 * Average monthly spending analytics
 * Recent transactions overview
-![Dashboard Screenshot](D:\expense_tracker\screenshots\dashboard.png)
+![Dashboard Screenshot](screenshots\dashboard.png)
 
 ### Expense Management
 
@@ -28,8 +28,8 @@ This application helps users record, organize, and analyze their expenses throug
 * Delete expenses
 * View all expenses in tabular format
 * Load More / Pagination support for large datasets
-![Add Expense](D:\expense_tracker\screenshots\add_expense.png)
-![View Expense](D:\expense_tracker\screenshots\view_expense.png)
+![Add Expense](screenshots\add_expense.png)
+![View Expense](screenshots\view_expense.png)
 
 ### Category Management
 
@@ -44,9 +44,9 @@ This application helps users record, organize, and analyze their expenses throug
 * Spending Trend Line Chart
 * Top Expenses Analysis
 * Visual Financial Insights Dashboard
-![Report](D:\expense_tracker\screenshots\report1.png)
-![Report](D:\expense_tracker\screenshots\report2.png)
-![Report](D:\expense_tracker\screenshots\report3.png)
+![Report](screenshots\report1.png)
+![Report](screenshots\report2.png)
+![Report](screenshots\report3.png)
 
 ### Search & Filtering
 
